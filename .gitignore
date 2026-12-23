@@ -1,0 +1,23 @@
+# ไฟล์ที่ผู้ใช้อัปโหลด (อาจมีข้อมูลลูกค้า เช่น สลิปโอนเงิน) — ห้ามขึ้น GitHub
+assets/uploads/*
+!assets/uploads/.htaccess
+!assets/uploads/*/
+assets/uploads/*/*
+!assets/uploads/*/.gitkeep
+
+# ไฟล์สำรองฐานข้อมูลและไฟล์บีบอัด (schema.sql ยังถูกเก็บตามปกติ)
+database/backup*.sql
+database/*_dump.sql
+*.zip
+
+# ข้อมูลลับ / ค่าตั้งค่าเฉพาะเครื่อง
+.env
+config/*.local.php
+
+# ไฟล์ของโปรแกรมแก้ไขและระบบปฏิบัติการ
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
